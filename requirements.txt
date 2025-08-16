@@ -1,0 +1,22 @@
+# Core Computer Vision
+opencv-python
+torch
+torchvision
+gitpython>=3.1.30
+pillow>=10.3.0
+tqdm>=4.66.3
+
+# Data Handling
+numpy
+pandas
+
+# Environment Variables + LLM Architecture
+python-dotenv
+ollama
+
+# Optional for future API
+# openai
+# google-generativeai
+
+# Communication
+requests
